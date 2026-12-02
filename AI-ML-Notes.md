@@ -15,6 +15,9 @@ Or after some incidents where AI agents *went rogue* [*broke out* of their sandb
 For a micro-example, see a comparison of how different AI models perform (and cost) on a given task that is easy for humans: https://arcprize.org/tasks/a3f84088.  
 There is a set of tests used to measure fluid intelligence or 'General Intelligence' called the "Abstraction and Reasoning Corpus for Artificial General Intelligence" (ARC-AGI) benchmark. It is outlined at: https://arcprize.org/arc-agi and I think it is a useful starting place for hunting down information about relative costs associated with a variety of widely-used models.  
 
+Although it was published a while ago (13 November 2025) Daya Shankar's "[Best Open-Source LLM Models in 2026: Coding, Local, Agentic AI, Benchmarks, and License](https://huggingface.co/blog/daya-shankar/open-source-llms)." seems like a useful set of ways to assess Model options against a broad range of criteria.  
+Portions of which were updated 6 months later (13 May 2026) in his [The Best Open Source and Open-Weight LLM Models to Run Locally in 2026](https://huggingface.co/blog/daya-shankar/open-source-llm-models-to-run-locally).  
+
 
 ## AI Data Center Resource Demands  
 An analysis from: [Prunelia Stuart](https://www.linkedin.com/in/pruneliastuart/)  Senior Program Project Manager | Hyperscale Data Centers | Tech, Construction & Change Management Expert | CAPEX Optimisation | Delivering Cross-Functional Projects at Scale  
