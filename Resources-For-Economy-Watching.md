@@ -16,7 +16,7 @@ In the context of my interests and needs, "*economy watching*" is largely *watch
 * University of Michigan: Consumer Sentiment (UMCSENT) [https://fred.stlouisfed.org/series/UMCSENT/](https://fred.stlouisfed.org/series/UMCSENT/) or for a broader set of Consumer Sentiment survey results from the University of Michigan [https://data.sca.isr.umich.edu/charts.php](https://data.sca.isr.umich.edu/charts.php)  
 * Economic Indicators Calendar [https://www.newyorkfed.org/research/calendars/nationalecon_cal](https://www.newyorkfed.org/research/calendars/nationalecon_cal)  
 * A collection of indicators from Trading Economics [https://tradingeconomics.com/indicators](https://tradingeconomics.com/indicators)  
-* Job Openings and Labor Turnover Survey (JOLTS) program produces data on job openings, hires, and separations: [https://www.bls.gov/jlt/home.htm](https://www.bls.gov/jlt/home.htm)  
+* Job Openings and Labor Turnover Survey (JOLTS) program produces data on job openings & hires (*often viewed as a measure of labor demand*), and separations (*viewed manys ways, requires context*): [https://www.bls.gov/jlt/home.htm](https://www.bls.gov/jlt/home.htm)  
 * Jobless claims: [https://fred.stlouisfed.org/series/ICSA](https://fred.stlouisfed.org/series/ICSA)  
 * Unemployment rate: [https://fred.stlouisfed.org/series/UNRATE](https://fred.stlouisfed.org/series/UNRATE)  
   * With supporting information from the U.S. Bureau of Labor Statistics: [https://www.bls.gov/bls/unemployment.htm](https://www.bls.gov/bls/unemployment.htm) and [https://www.bls.gov/bls/newsrels.htm#OEUS](https://www.bls.gov/bls/newsrels.htm#OEUS)  
