@@ -15,6 +15,10 @@ Kate Kealey, Des Moines Register, [reported](https://www.desmoinesregister.com/s
 Nick El Hajj, Des Moines Register [reported](https://enewspaper.desmoinesregister.com?publink=0a0976c21_1352131) that:  
 >"Iowa’s population grew 4.7% from 2010 to 2020, but 68 of 99 counties lost population, according to 2020 U.S. Census data."  
 
+In the fall of 2026 Iowans elected Democratic Governor-elect Rob Sand.  December 10, 2026, Republican Iowa Senate Majority Leader [Mike Klimesh responded](https://www.desmoinesregister.com/story/news/politics/2026/12/10/mike-klimesh-iowa-senate-republicans-rob-sand/93129409007/) by listing his "*Red Lines*":  
+>"Life. Second Amendment rights. We're not going to increase the size of government. We're not going to increase government spending. Those are simple Republican red lines. And it's my job as the majority leader to hold those red lines, and I will hold those red lines."  
+
+
 
 ### Sections  
 * [State of Iowa Finances](#state_of_iowa_finances)  
